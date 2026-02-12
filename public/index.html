@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Legal Academy</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23111'/><path d='M50 20L25 35v10l25 15 25-15V35L50 20z' fill='%23c9a84c' opacity='0.9'/><path d='M25 50v10l25 15 25-15V50L50 65 25 50z' fill='%23c9a84c' opacity='0.6'/></svg>">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header__brand">
+        <div class="header__logo">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4L6 13v5l14 8 14-8v-5L20 4z" fill="#c9a84c"/>
+            <path d="M6 22v5l14 8 14-8v-5L20 30 6 22z" fill="#c9a84c" opacity="0.6"/>
+          </svg>
+        </div>
+        <div class="header__text">
+          <h1 class="header__title">Legal Academy</h1>
+          <p class="header__subtitle">Повышение квалификации</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- User Card -->
+    <section class="user-card">
+      <div class="user-card__info">
+        <div class="user-card__avatar" id="userAvatar">—</div>
+        <div class="user-card__details">
+          <h2 class="user-card__name" id="userName">Загрузка...</h2>
+          <div class="user-card__subscription">
+            <span class="user-card__label">Подписка до</span>
+            <span class="user-card__date" id="subscriptionDate">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Overall Progress -->
+      <div class="progress-section">
+        <div class="progress-section__header">
+          <span class="progress-section__title">Общий прогресс</span>
+          <span class="progress-section__value" id="progressValue">0%</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-bar__fill" id="progressBar" style="width: 0%"></div>
+        </div>
+        <div class="progress-section__stats">
+          <span id="progressStats">0 из 0 материалов</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section">
+      <h2 class="section-title">Программа обучения</h2>
+      <div class="courses-list" id="coursesList">
+        <!-- Courses will be injected here -->
+      </div>
+    </section>
+
+    <!-- Course Detail View (hidden by default) -->
+    <section class="course-detail" id="courseDetail" style="display: none;">
+      <button class="back-btn" id="backBtn">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Назад
+      </button>
+
+      <div class="course-detail__header" id="courseDetailHeader">
+        <!-- Course header will be injected -->
+      </div>
+
+      <div class="blocks-list" id="blocksList">
+        <!-- Blocks will be injected here -->
+      </div>
+    </section>
+
+    <!-- Bottom spacer for Telegram -->
+    <div style="height: 40px;"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
